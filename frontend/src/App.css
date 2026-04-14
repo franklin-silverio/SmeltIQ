@@ -1,0 +1,73 @@
+.app-container {
+  padding: 24px;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+.app-container h1 {
+  font-size: 24px;
+  margin-bottom: 8px;
+  color: var(--text-h, #08060d);
+}
+
+.app-container p.subtitle {
+  font-size: 14px;
+  color: var(--text, #6b6375);
+  margin-bottom: 20px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  border: 1px solid var(--border, #e5e4e7);
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+thead {
+  background: var(--code-bg, #f4f3ec);
+  position: sticky;
+  top: 0;
+}
+
+th {
+  text-align: left;
+  padding: 10px 14px;
+  font-weight: 600;
+  color: var(--text-h, #08060d);
+  border-bottom: 2px solid var(--border, #e5e4e7);
+}
+
+td {
+  padding: 8px 14px;
+  border-bottom: 1px solid var(--border, #e5e4e7);
+  color: var(--text, #6b6375);
+}
+
+tbody tr:hover {
+  background: var(--accent-bg, rgba(170, 59, 255, 0.05));
+}
+
+.loading {
+  text-align: center;
+  padding: 48px;
+  font-size: 16px;
+  color: var(--text, #6b6375);
+}
+
+.error {
+  text-align: center;
+  padding: 48px;
+  font-size: 16px;
+  color: #e53e3e;
+}
+
+.row-count {
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--text, #6b6375);
+}
